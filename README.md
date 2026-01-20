@@ -1,6 +1,6 @@
 # BookNest – Biblioteka książek
 
-[GitHub link]: https://github.com/ivan-baranovskyi/booknest.git
+[GitHub link](https://github.com/ivan-baranovskyi/booknest)
 
 ## Opis projektu
 
