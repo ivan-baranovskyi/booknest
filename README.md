@@ -1,5 +1,7 @@
 # BookNest – Biblioteka książek
 
+[GitHub link]: https://github.com/ivan-baranovskyi/booknest.git
+
 ## Opis projektu
 
 **BookNest** to natywna aplikacja mobilna stworzona w technologii **Flutter** w ramach przedmiotu  
